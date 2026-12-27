@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "6b31162c4c8d40f938f415be"
+  },
+  "name": "Spongebob",
+  "age": 30,
+  "gpa": 3.2,
+  "fullTime": true
+},
+{
+  "_id": {
+    "$oid": "6b3116b94c8d40f938f415bf"
+  },
+  "name": "Patrick",
+  "age": 38,
+  "gpa": 1.5,
+  "fullTime": true
+},
+{
+  "_id": {
+    "$oid": "6b3116b94c8d40f938f415c0"
+  },
+  "name": "Sandy",
+  "age": 27,
+  "gpa": 4,
+  "fullTime": true
+},
+{
+  "_id": {
+    "$oid": "6b3116b94c8d40f938f415c1"
+  },
+  "name": "Garry",
+  "age": 18,
+  "gpa": 2.5,
+  "fullTime": true
+}]
